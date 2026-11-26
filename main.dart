@@ -29,10 +29,7 @@ class ProfileScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: const Color(0xFFF1F3FA),
       appBar: AppBar(
-        title: const Text(
-          'My Profile',
-          style: TextStyle(fontWeight: FontWeight.bold),
-        ),
+        title: const Text('My Profile'),
         centerTitle: true,
         backgroundColor: Colors.indigo,
         foregroundColor: Colors.white,
@@ -42,7 +39,7 @@ class ProfileScreen extends StatelessWidget {
           padding: const EdgeInsets.all(16),
           child: ConstrainedBox(
             constraints: const BoxConstraints(maxWidth: 360),
-            child: ProfileCard(),
+            child: const ProfileCard(),
           ),
         ),
       ),
@@ -78,9 +75,7 @@ class ProfileCard extends StatelessWidget {
                 ),
               ),
             ),
-
             const SizedBox(height: 18),
-
             const Text(
               'Madhubalan S',
               textAlign: TextAlign.center,
@@ -90,9 +85,7 @@ class ProfileCard extends StatelessWidget {
                 color: Colors.indigo,
               ),
             ),
-
             const SizedBox(height: 6),
-
             const Text(
               'Aerospace Engineering Student',
               textAlign: TextAlign.center,
@@ -101,9 +94,7 @@ class ProfileCard extends StatelessWidget {
                 color: Colors.grey,
               ),
             ),
-
             const SizedBox(height: 8),
-
             Container(
               padding: const EdgeInsets.symmetric(
                 horizontal: 14,
@@ -121,30 +112,22 @@ class ProfileCard extends StatelessWidget {
                 ),
               ),
             ),
-
             const SizedBox(height: 24),
-
             const Divider(),
-
             const ContactRow(
               icon: Icons.email_outlined,
               text: 'your.email@example.com',
             ),
-
             const ContactRow(
               icon: Icons.phone_outlined,
               text: 'Add your phone number',
             ),
-
             const ContactRow(
               icon: Icons.location_on_outlined,
               text: 'Chennai, Tamil Nadu',
             ),
-
             const Divider(),
-
             const SizedBox(height: 12),
-
             const Text(
               'Dream • Design • Develop',
               style: TextStyle(
