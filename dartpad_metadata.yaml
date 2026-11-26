@@ -1,0 +1,5 @@
+
+name: Profile Card App
+mode: flutter
+files:
+  - name: main.dart
